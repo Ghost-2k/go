@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="refresh" content="0; url=https://YOUR-LINK-HERE.com" />
+  <title>Please wait...</title>
+  <script>
+    window.location.replace("https://YOUR-LINK-HERE.com");
+  </script>
+</head>
+<body style="font-family: Arial, sans-serif; text-align:center; padding:40px;">
+  <h2>Redirecting...</h2>
+  <p>If you are not redirected automatically, click below.</p>
+  <p><a href="https://YOUR-LINK-HERE.com">Continue</a></p>
+</body>
+</html>
